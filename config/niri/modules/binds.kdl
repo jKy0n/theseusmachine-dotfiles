@@ -53,7 +53,9 @@ binds {
     XF86AudioNext allow-when-locked=true { spawn-sh "dbus-send --print-reply --dest=org.mpris.MediaPlayer2.spotify /org/mpris/MediaPlayer2 org.mpris.MediaPlayer2.Player.Next"; }
 
     // --- Screenshot ---
-    Print hotkey-overlay-title="Take a window screenshot" { spawn-sh "noctalia msg screenshot-region"; }
+    Print hotkey-overlay-title="Take a screenshot and open in Satty" { spawn-sh "noctalia msg screenshot-fullscreen all"; }
+    Mod+Shift+Print hotkey-overlay-title="Take a screenshot and open in Satty" { spawn-sh "noctalia msg screenshot-region"; }
+
 
     // Intercepta Ctrl + Scroll no Wayland e injeta a troca de abas no Firefox/Apps - Necessita de wtype
     Ctrl+WheelScrollDown { spawn "wtype" "-M" "ctrl" "-k" "Page_Down"; }

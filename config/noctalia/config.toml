@@ -7,7 +7,7 @@
 
 [audio]
 sound_theme = "Pop"
-sound_volume = 0.4
+sound_volume = 0.5
 
 [backdrop]
 enabled = true

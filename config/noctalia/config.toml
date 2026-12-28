@@ -6,7 +6,8 @@
 # GTK 3/4, Qt, KColorScheme e niri são tematizados por [theme.templates] abaixo.
 
 [audio]
-sound_volume = 0.7
+sound_theme = "Pop"
+sound_volume = 0.4
 
 [backdrop]
 enabled = true

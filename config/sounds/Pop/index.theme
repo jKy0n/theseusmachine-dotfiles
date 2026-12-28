@@ -1,0 +1,8 @@
+[Sound Theme]
+Name=Pop
+Comment=Pop!_OS sound theme (subset used by Noctalia)
+Inherits=freedesktop
+Directories=stereo
+
+[stereo]
+OutputProfile=stereo

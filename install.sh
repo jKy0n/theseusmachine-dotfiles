@@ -37,4 +37,8 @@ ln -sfv "$DOTFILES/modprobed-db/modprobed-db.conf" "$TARGET_BASE/modprobed-db.co
 mkdir -p "$TARGET_BASE/noctalia"
 ln -sfv "$DOTFILES/noctalia/config.toml" "$TARGET_BASE/noctalia/config.toml"
 
+# Tema de som da Noctalia ([audio] sound_theme = "Pop"): vive em ~/.local/share, fora do stow.
+mkdir -p "$HOME/.local/share/sounds"
+ln -sfnv "$DOTFILES/sounds/Pop" "$HOME/.local/share/sounds/Pop"
+
 echo "==> Concluído"

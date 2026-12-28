@@ -1,0 +1,4 @@
+# Tema "feh" = opções padrão de toda chamada do feh (aplicado pelo nome do executável).
+# 2408x1008 = 70% do LG ULTRAWIDE (3440x1440); mesmo tamanho da window-rule do niri.
+# --scale-down encolhe só o que não cabe; imagem menor fica em 100%.
+feh --geometry 2408x1008 --scale-down

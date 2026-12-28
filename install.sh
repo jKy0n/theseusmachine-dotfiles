@@ -9,7 +9,7 @@ DOTFILES="$HOME/.dotfiles/config"
 TARGET_BASE="$HOME/.config"
 
 # pacotes padrão: destino é sempre $TARGET_BASE/<pkg>
-PACKAGES=(atuin fastfetch modprobed-db niri satty xdg-desktop-portal)
+PACKAGES=(atuin fastfetch feh modprobed-db niri satty xdg-desktop-portal)
 
 echo "==> Aplicando stow"
 for pkg in "${PACKAGES[@]}"; do

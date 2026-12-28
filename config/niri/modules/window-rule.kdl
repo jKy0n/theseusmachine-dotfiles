@@ -69,11 +69,12 @@ window-rule {  // Dolphin - Portal KDE
 
 // F  ------------------------------------------------------------
 
-window-rule {  // feh - Image Viewer
-    match app-id="feh"
+window-rule {  // feh - Image Viewer (70% do ultrawide; mesmo tamanho em config/feh/themes)
+    match app-id="^feh$"
+    open-on-output "LG Electronics LG ULTRAWIDE 303AZAL1C616"
     open-floating true
-    default-column-width { fixed 1536; }
-    default-window-height { fixed 864; }
+    default-column-width { fixed 2408; }
+    default-window-height { fixed 1008; }
 }
 
 window-rule {  // Firefox - Bitwarden
